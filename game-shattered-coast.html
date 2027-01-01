@@ -21,6 +21,7 @@
 .gameplay .music { margin-top:8px; color:#9fb4b0; font-size:14px; }
 .gameplay .dev { margin:16px auto 0; max-width:46ch; color:#c5d4d0; font-size:16px; line-height:1.6; }
 </style>
+<script src="menu.js" defer></script>
 </head>
 <body>
 <div class="foam-strand a"></div>
@@ -31,9 +32,9 @@
       <img class="mark" src="logo-navy.jpg" alt="Shattered Coast logo" />
       <div class="word"><strong>SHATTERED COAST</strong><em><span></span> INTERACTIVE <span></span></em></div>
     </a>
-    <button class="menu-btn" type="button" aria-label="Open menu">Menu</button>
-    <nav>
-      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="flash-in-the-pan.html">Flash in the Pan</a></div></div>
+    <button class="menu-btn" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav">
+      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="low-tide-high-hopes.html">Low Tide High Hopes</a></div></div>
       <div class="drop"><a href="helm.html">Apps</a><div class="menu"><a href="helm.html">Home</a></div></div>
       <a href="who-we-are.html">Who We Are</a>
     </nav>
@@ -57,14 +58,5 @@
     <cite>— Darren Lundquist, Founder</cite>
   </blockquote>
 </main>
-<script>
-document.querySelectorAll(".menu-btn").forEach(function(btn){
-  btn.addEventListener("click", function(){
-    var h = btn.closest("header");
-    h.classList.toggle("open");
-    btn.textContent = h.classList.contains("open") ? "Close" : "Menu";
-  });
-});
-</script>
 </body>
 </html>

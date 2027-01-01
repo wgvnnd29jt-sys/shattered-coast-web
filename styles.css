@@ -114,17 +114,12 @@ footer {
     gap: 4px; padding: 8px 0 16px; margin-left: 0;
   }
   header.open nav { display: flex; }
-  nav .drop { padding-bottom: 0; }
-  nav .menu {
-    display: block; position: static; transform: none;
-    min-width: 0; background: transparent; border: 0; padding: 0 0 8px 14px;
-  }
 }
 nav .drop { position: relative; padding-bottom: 8px; }
 nav .drop > a { display: inline-flex; align-items: center; gap: 6px; }
 nav .menu {
   display: none; position: absolute; top: 100%; left: 50%;
-  transform: translateX(-50%); min-width: 160px;
+  transform: translateX(-50%); min-width: 228px;
   background: #0a1c28; border: 1px solid var(--line);
   padding: 12px 0 8px; z-index: 20;
 }
@@ -146,3 +141,73 @@ nav .menu a {
 }
 .helm-hero .barber { color: #d4af37; }
 .helm-hero .helm { color: #7b3ff2; }
+
+nav .menu a:hover, nav .menu a:focus-visible, .badge a:hover { text-decoration: underline; text-underline-offset: 4px; }
+#games { scroll-margin-top: 104px; }
+.feature {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 26px 32px; margin-top: 24px; border: 1px solid var(--line); background: #081c29;
+}
+.feature img, .feature::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.feature img { object-fit: cover; object-position: 50% 59%; }
+.feature::after {
+  content: ""; z-index: -1;
+  background: linear-gradient(100deg, #031421 3%, rgba(4,22,35,.89) 20%, rgba(4,22,35,.12) 57%, rgba(4,22,35,.49));
+}
+.feature span { font-size: 11px; letter-spacing: .21em; color: var(--foam); text-transform: uppercase; }
+.feature strong { display: block; font: 800 clamp(32px,4vw,48px)/1 "Barlow Condensed",sans-serif; text-transform: uppercase; margin-top: 5px; }
+.wishlist {
+  background: var(--foam); color: #071923; border: 1px solid transparent;
+  font: 700 22px/1 "Barlow Condensed",sans-serif; text-transform: uppercase; letter-spacing: .045em;
+  display: inline-flex; gap: 13px; padding: 18px 25px; align-items: center; justify-content: center;
+  min-height: 64px; white-space: nowrap; flex-shrink: 0;
+}
+.wishlist:hover, .wishlist:focus-visible { background: #cefff3; }
+.wishlist:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.tide { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: 6%; align-items: center; padding: clamp(54px,8vw,116px) 0; }
+.tide h1 { font-size: clamp(52px,7.7vw,110px); margin-bottom: 30px; }
+.tide-copy p:not(.pin) { font-size: 18px; color: #c5d4d0; line-height: 1.65; max-width: 45ch; margin: 14px 0; }
+.tide-art svg { display: block; width: 100%; }
+.more-work { display: inline-block; margin-top: 22px; text-transform: uppercase; letter-spacing: .15em; font-size: 13px; color: var(--foam); }
+@media (min-width: 721px) and (max-width: 920px) {
+  .cards { grid-template-columns: repeat(2,1fr); }
+  .bar, nav { gap: 14px; }
+  nav a, .steam { font-size: 11px; letter-spacing: .08em; }
+  .word strong { font-size: 17px; }
+  .word em { letter-spacing: .15em; }
+  .steam { padding: 10px; }
+}
+@media (max-width: 720px) {
+  nav .drop { padding-bottom: 0; }
+  nav .menu {
+    display: block; position: static; transform: none;
+    min-width: 0; background: transparent; border: 0; padding: 0 0 8px 14px;
+  }
+  .bar { gap: 12px; }
+  .feature { align-items: flex-start; flex-direction: column; padding: 20px; }
+  .feature img { left: 28%; object-position: 51% 61%; }
+  .feature::after { background: linear-gradient(90deg,#031421 29%,rgba(4,22,35,.68) 52%,rgba(4,22,35,.02) 88%); }
+  .wishlist { font-size: 20px; min-height: 54px; padding: 14px 18px; gap: 10px; }
+  .tide { grid-template-columns: 1fr; gap: 34px; }
+  .tide-art { width: min(82%,360px); margin-inline: auto; }
+  .tide h1 { font-size: clamp(52px,14vw,82px); }
+  footer { flex-wrap: wrap; gap: 10px; }
+  #games { scroll-margin-top: 156px; }
+}
+@media (max-width: 520px) {
+  .wrap { width: calc(100% - 32px); }
+  .mark { width: 39px; height: 39px; }
+  .brand { gap: 8px; }
+  .word strong { font-size: 16px; letter-spacing: .04em; }
+  .word em { font-size: 9px; letter-spacing: .18em; }
+  .word em span { width: 15px; }
+  .bar .steam { display: none; }
+  .feature { padding: 18px 14px; }
+  .feature .wishlist { padding-inline: 13px; font-size: 18px; gap: 7px; }
+  header.open .steam { display: inline-flex; margin-bottom: 4px; }
+  .menu-btn { padding: 9px 10px; }
+  .hero h1 { font-size: clamp(40px,12.9vw,56px); }
+  .hero-mark img { width: min(52%,190px); }
+  #games { scroll-margin-top: 90px; }
+}

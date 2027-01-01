@@ -19,13 +19,15 @@
 .helm-list .helmword { color: #9b6dff; }
 .helm-list .status { font-family: Barlow, sans-serif; font-size: 11px; letter-spacing: .16em; color: #888; }
 </style>
+<script src="menu.js" defer></script>
 </head>
 <body class="helm-page">
 <header>
   <div class="wrap bar">
     <a class="brand" href="index.html"><img class="mark" src="logo-navy.jpg" alt="" /><div class="word"><strong>SHATTERED COAST</strong><em><span></span> INTERACTIVE <span></span></em></div></a>
-    <nav>
-      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="flash-in-the-pan.html">Flash in the Pan</a></div></div>
+    <button class="menu-btn" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav">
+      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="low-tide-high-hopes.html">Low Tide High Hopes</a></div></div>
       <div class="drop"><a href="helm.html">Apps</a><div class="menu"><a href="helm.html">Home</a></div></div>
       <a href="who-we-are.html">Who We Are</a>
     </nav>

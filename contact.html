@@ -6,6 +6,7 @@
 <title>Get in touch</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<script src="menu.js" defer></script>
 </head>
 <body>
 <header>
@@ -14,8 +15,9 @@
       <img class="mark" src="logo-navy.jpg" alt="Shattered Coast logo" />
       <div class="word"><strong>SHATTERED COAST</strong><em><span></span> INTERACTIVE <span></span></em></div>
     </a>
-    <nav>
-      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="flash-in-the-pan.html">Flash in the Pan</a></div></div>
+    <button class="menu-btn" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav">
+      <div class="drop"><a href="game-shattered-coast.html">Games</a><div class="menu"><a href="game-shattered-coast.html">Shattered Coast</a><a href="dont-send-help.html">Don't Send Help</a><a href="low-tide-high-hopes.html">Low Tide High Hopes</a></div></div>
       <div class="drop"><a href="helm.html">Apps</a><div class="menu"><a href="helm.html">Home</a></div></div>
       <a href="who-we-are.html">Who We Are</a>
     </nav>
